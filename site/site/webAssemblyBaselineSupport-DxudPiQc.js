@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+var e=typeof WebAssembly<`u`;function t(t){return e&&typeof WebAssembly.validate==`function`&&WebAssembly.validate(t)}var n=t(new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,123,3,2,1,0,10,10,1,8,0,65,0,253,15,253,98,11])),r=t(new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,127,3,2,1,0,5,3,1,0,1,10,22,1,20,0,65,0,65,0,65,0,252,10,0,0,67,0,0,0,0,252,0,192,11]));export{n,e as r,r as t};
+//# sourceMappingURL=webAssemblyBaselineSupport-DxudPiQc.js.map

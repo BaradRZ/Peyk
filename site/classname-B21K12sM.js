@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{j as e,y as t}from"./solid-B0Du5GQu.js";function n(n,r){t(e(r,(e,t)=>{let r=e?e.split(` `).filter(Boolean):[],i=t?t.split(` `).filter(e=>e&&!r.includes(e)):[];i.length&&n.classList.remove(...i),r.length&&n.classList.add(...r)}))}function r(e,...t){e.classList.add(...t)}export{r as n,n as t};
+//# sourceMappingURL=classname-B21K12sM.js.map

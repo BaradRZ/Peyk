@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{C as e,M as t,g as n}from"./solid-B0Du5GQu.js";import{t as r}from"./requestRAF-tfYz3awG.js";function i(i,a=`y`){let[o,s]=e(0),c=!1,l=e=>{c||(c=!0,r(()=>{c=!1,s(a===`y`?e.scrollTop:Math.abs(e.scrollLeft))}))};return n(()=>{let e=i();if(!e){s(0);return}l(e);let n=()=>l(e);e.addEventListener(`scroll`,n,{passive:!0}),t(()=>{e.removeEventListener(`scroll`,n)})}),o}export{i as t};
+//# sourceMappingURL=useScrollPosition-CX1SJanx.js.map

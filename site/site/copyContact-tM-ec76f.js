@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{r as e}from"./toast-BqR1LscF.js";import{r as t}from"./clipboard-DCbrtHvI.js";var n=`https://t.me/`;function r(n){t(`@`+n),e({langPackKey:`UsernameCopied`})}function i(r){t(n+r),e({langPackKey:`LinkCopied`})}function a(n){t(n.replace(/\s/g,``)),e({langPackKey:`PhoneCopied`})}function o(n){t(n),e({langPackKey:`IdCopied`})}export{r as a,i,o as n,a as r,n as t};
+//# sourceMappingURL=copyContact-tM-ec76f.js.map

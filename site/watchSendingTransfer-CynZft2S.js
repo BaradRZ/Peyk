@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{n as e}from"./rootScope-0osDGv7g.js";function t(t,n){let r=({tempId:e,tempMessage:r,message:i})=>{e===t.mid&&r?.peerId===t.peerId&&n.onSent(i)},i=({tempId:e,peerId:r,error:i})=>{e===t.mid&&r===t.peerId&&n.onError(i)};return e.addEventListener(`message_sent`,r),e.addEventListener(`message_error`,i),()=>{e.removeEventListener(`message_sent`,r),e.removeEventListener(`message_error`,i)}}export{t};
+//# sourceMappingURL=watchSendingTransfer-CynZft2S.js.map

@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{t as e}from"./lerp-DntFbA3F.js";import{t}from"./easings-BWhDqqVj.js";import{t as n}from"./requestRAF-tfYz3awG.js";function r(r,i,a,o,{easing:s=t,onEnd:c=()=>{}}={}){let l,u=!1;function d(){if(u)return;let t=performance.now();l||(l=t);let f=t-l,p=a?Math.min(f/a,1):1,m=s(p);r instanceof Array&&i instanceof Array?o(r.map((t,n)=>e(t,i[n],m))):o(e(r,i,m)),p<1?n(d):c()}return n(d),()=>{u=!0}}export{r as t};
+//# sourceMappingURL=animateValue-C4sxK1Rv.js.map

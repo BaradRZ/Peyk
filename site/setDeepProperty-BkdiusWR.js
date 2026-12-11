@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+function e(...e){return e.join(``)}function t(e){return e.split(``)}function n(e,t,n,r){let i=t.split(``),a=i.length,o=e;for(let e=0;e<a-1;++e){var s;let t=i[e];o=(s=o)[t]??(s[t]={})}let c=i[a-1];n===void 0&&r?delete o[c]:o[c]=n}export{n,t as r,e as t};
+//# sourceMappingURL=setDeepProperty-BkdiusWR.js.map

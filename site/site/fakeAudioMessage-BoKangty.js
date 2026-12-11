@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{n as e}from"./rootScope-0osDGv7g.js";async function t({doc:t,peerId:n,mid:r,savedMusic:i}){return{_:`message`,id:r,mid:r,peer_id:await e.managers.appPeersManager.getOutputPeer(n),peerId:n,fromId:n,date:t.date,message:``,pFlags:{local:!0,...i?{fakeForSavedMusic:!0}:{}},media:{_:`messageMediaDocument`,document:t,pFlags:{}}}}export{t};
+//# sourceMappingURL=fakeAudioMessage-BoKangty.js.map

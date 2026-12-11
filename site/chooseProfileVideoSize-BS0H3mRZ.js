@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{n as e}from"./rolldown-runtime-CdcDxHOQ.js";var t=e({default:()=>n});function n(e,t=`preview`){let n=e.video_sizes?.filter(e=>e._===`videoSize`);if(n?.length)return t===`preview`?n.find(e=>e.type===`p`)||n.reduce((e,t)=>t.size<e.size?t:e,n[0]):n.find(e=>e.type===`u`)||n.reduce((e,t)=>t.size>e.size?t:e,n[0])}export{t as n,n as t};
+//# sourceMappingURL=chooseProfileVideoSize-BS0H3mRZ.js.map

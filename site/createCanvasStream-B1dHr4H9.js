@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+function e({width:e=0,height:t=0,image:n}={}){let r=document.createElement(`canvas`);r.width=e,r.height=t;let i=r.captureStream();i.getVideoTracks()[0].enabled=!0;let a=r.getContext(`2d`);return n&&(a.drawImage(n,0,0,e,t),a.globalAlpha=.5,a.fillStyle=`#000`),a.fillRect(0,0,e,t),i}export{e as t};
+//# sourceMappingURL=createCanvasStream-B1dHr4H9.js.map

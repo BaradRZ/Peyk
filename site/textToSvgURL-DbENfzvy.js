@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+function e(e){let t=new Blob([e],{type:`image/svg+xml;charset=utf-8`});return new Promise(e=>{let n=new FileReader;n.onload=t=>{e(t.target.result)},n.readAsDataURL(t)})}export{e as t};
+//# sourceMappingURL=textToSvgURL-DbENfzvy.js.map

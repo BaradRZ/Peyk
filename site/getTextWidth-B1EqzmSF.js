@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{t as e}from"./isRTL-BayRdYbL.js";var t;function n(n,r){return t||(t=document.createElement(`canvas`).getContext(`2d`,{alpha:!1})),t.font!==r&&(t.font=r),t.direction=e(n)?`rtl`:`ltr`,t.measureText(n).width}export{n as t};
+//# sourceMappingURL=getTextWidth-B1EqzmSF.js.map

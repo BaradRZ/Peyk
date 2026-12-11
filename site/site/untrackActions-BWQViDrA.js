@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{t as e}from"./icon-BHUTk2fd.js";import{L as t}from"./solid-B0Du5GQu.js";import{t as n}from"./classNames-HGN7N_ne.js";var r={Container:`_Container_kt8mg_1`,Icon:`_Icon_kt8mg_25`};function i(t,i){let a=document.createElement(`div`);return a.className=n(r.Container,i),a.appendChild(e(t,r.Icon)),a}function a(e){for(let n in e){let r=e[n];e[n]=(...e)=>t(()=>r(...e))}return e}export{i as n,r,a as t};
+//# sourceMappingURL=untrackActions-BWQViDrA.js.map

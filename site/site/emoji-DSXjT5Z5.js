@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{n as e,r as t}from"./emojiImage-CkC8ylzm.js";var n=/[^\u0000-¨ª-­¯-῿]/;function r(r,i=1/0){if(!n.test(r))return;let a=t(r,i+1);if(!a.length||a.length>i)return;let o=[],s=0;for(let{index:t,emoji:n,unicode:i}of a)t>s&&o.push(r.slice(s,t)),o.push({emoji:n,src:new URL(e(i),location.href).href}),s=t+n.length;return s<r.length&&o.push(r.slice(s)),o}export{r as splitWidgetEmoji};
+//# sourceMappingURL=emoji-DSXjT5Z5.js.map

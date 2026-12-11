@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{i as e,r as t}from"./icon-BHUTk2fd.js";import{A as n,I as r}from"./solid-B0Du5GQu.js";import{c as i,g as a,m as o}from"./web-FH1QzTRi.js";import{t as s}from"./classNames-HGN7N_ne.js";var c=a(`<span aria-hidden=true>`),l=a=>{let[l,u]=r(a,[`icon`,`class`]);return(()=>{var r=c();return o(r,n({get class(){return s(`tgico`,e(l.icon),l.class)}},u),!1,!0),i(r,()=>t(l.icon)),r})()};export{l as t};
+//# sourceMappingURL=iconTsx-BRufHQtf.js.map

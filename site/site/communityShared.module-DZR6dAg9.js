@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+var e={hero:`_hero_11qo7_1`,avatarMedia:`_avatarMedia_11qo7_9`,peerAvatar:`_peerAvatar_11qo7_14`,peerAvatarOverlay:`_peerAvatarOverlay_11qo7_18`,hiddenPeerIcon:`_hiddenPeerIcon_11qo7_27`,editorFields:`_editorFields_11qo7_36`,primaryButton:`_primaryButton_11qo7_40`,saveCorner:`_saveCorner_11qo7_47`,empty:`_empty_11qo7_52`,footerAction:`_footerAction_11qo7_58`,pendingCount:`_pendingCount_11qo7_62`};export{e as t};
+//# sourceMappingURL=communityShared.module-DZR6dAg9.js.map

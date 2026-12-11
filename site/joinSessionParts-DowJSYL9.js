@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{c as e,u as t}from"./langPack-DI22e6Z_.js";import{y as n}from"./solid-B0Du5GQu.js";import{c as r,f as i,g as a}from"./web-FH1QzTRi.js";var o=a(`<span>`);function s(a,s){return(()=>{var c=o();return r(c,()=>e(a.filter(e=>typeof e==`string`?e:e?.ltr).map(e=>{let t=typeof e!=`string`,n=t?e.ltr:e;return(()=>{var e=o();return i(e,`dir`,t?`ltr`:`auto`),r(e,n),e})()}),s)),n(()=>i(c,`dir`,t.isRTL()?`rtl`:`ltr`)),c})()}export{s as t};
+//# sourceMappingURL=joinSessionParts-DowJSYL9.js.map

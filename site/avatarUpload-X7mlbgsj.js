@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{C as e,x as t}from"./solid-B0Du5GQu.js";var[n,r]=t(()=>e(new Map)),i=n;function a(e,t){r(n=>{let r=new Map(n);return t?r.set(e,t):r.delete(e),r})}function o(e,t){let n=t.video||t.file;if(!n)return;let r=t.file?.cancel?.bind(t.file),i=t.video?.cancel?.bind(t.video);n.cancel=()=>{r?.(),i?.()},a(e,{promise:n}),Promise.all([t.file,t.video].filter(Boolean)).catch(()=>{}).finally(()=>a(e,null))}export{o as n,i as t};
+//# sourceMappingURL=avatarUpload-X7mlbgsj.js.map

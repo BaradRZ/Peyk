@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{a as e}from"./langPack-DI22e6Z_.js";function t(t,n=`auto`){if(t===0)return e(`FileSize.B`,[0]);let r=n===`auto`,i=1024,a=[`FileSize.B`,`FileSize.KB`,`FileSize.MB`,`FileSize.GB`,`FileSize.TB`,`FileSize.PB`],o=Math.min(Math.floor(Math.log(t)/Math.log(i)),a.length-1),s=n===`auto`?Math.max(0,o-1):n,c=Math.max(0,s),l=(t/i**o).toFixed(c);return e(a[o],[r?l:parseFloat(l)])}export{t};
+//# sourceMappingURL=formatBytes-3H63Udpk.js.map

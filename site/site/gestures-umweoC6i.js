@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{u as e}from"./langPack-DI22e6Z_.js";import"./gesture-policy-B8tGBPTD.js";var t=`data-widget-block`,n=new WeakMap;function r(e,t){n.set(e,t)}function i(e){return!!e?.closest?.(`[${t}]`)}function a(e){let r=e?.closest?.(`[${t}]`);return r&&n.get(r)}function o(r,i){let a=r?.closest?.(`[${t}]`);if(!a)return!1;if(n.get(a)?.x)return!0;let o=a.getBoundingClientRect();return(e.getIsRTL()?o.right-i:i-o.left)<20}export{r as a,i,a as n,o as r,t};
+//# sourceMappingURL=gestures-umweoC6i.js.map

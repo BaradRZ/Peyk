@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+var e=[`cachedStreamChunks`,`cachedHlsStreamChunks`,`cachedHlsQualityFiles`],t=`cachedFiles`,n=[t,...e],r={cachedTime:`Time-Cached`,contentLength:`Content-Length`,contentType:`Content-Type`},i=3600,a=86400,o=a*7,s=a*31,c=a*365;export{i as a,c,a as i,n as l,t as n,s as o,e as r,o as s,r as t};
+//# sourceMappingURL=constants-Ce7To9Xh.js.map

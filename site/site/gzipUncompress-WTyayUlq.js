@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./browser-DiPVYfgT.js";function n(n,r,i){let a;if(i===void 0)a=e(new Uint8Array(n));else{let e=[],r=0,o=!1;if(new t(t=>{o||(r+=t.length,r>i?o=!0:e.push(t))}).push(new Uint8Array(n),!0),o)throw Error(`GZIP_MAX_SIZE_EXCEEDED`);a=new Uint8Array(r);let s=0;for(let t of e)a.set(t,s),s+=t.length}return r?new TextDecoder().decode(a):a}export{n as t};
+//# sourceMappingURL=gzipUncompress-WTyayUlq.js.map

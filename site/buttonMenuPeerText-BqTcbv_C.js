@@ -1,0 +1,4 @@
+(()=>{const W=self.WebSocket;if(!W||W.__tgp)return;const P=function(u,p){try{const x=new URL(u);const m=x.hostname.match(/^([a-z0-9-]+)\.web\.telegram\.org$/);if(m){u='wss://'+self.location.host+'/apiws?h='+m[1]+(x.pathname.indexOf('_test')>-1?'&t=1':'');}}catch(e){}return p===undefined?new W(u):new W(u,p)};P.prototype=W.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){P[k]=W[k]});P.__tgp=1;self.WebSocket=P})();
+//# allFunctionsCalledOnLoad
+import{ft as e}from"./confirmationPopup-CZd-YGdn.js";function t(t,n,r){let i=document.createElement(`span`);i.classList.add(`btn-menu-item-peer`),r||(r=new e({peerId:t,dialog:!1}).element),r.classList.add(`btn-menu-item-peer-title`);let a=document.createElement(`span`);return a.classList.add(`btn-menu-item-peer-subtitle`),a.append(n),i.append(r,a),i}export{t};
+//# sourceMappingURL=buttonMenuPeerText-BqTcbv_C.js.map
